@@ -163,6 +163,50 @@
       font-size: 11px;
       padding: 22px 0 10px;
     }
+
+    .srs-wrap {
+      text-align: center;
+      padding: 6px 0 14px;
+    }
+
+    .srs-btn {
+      position: relative;
+      display: inline-block;
+      overflow: hidden;
+      padding: 12px 24px;
+      border-radius: 30px;
+      background: #f5b82e;
+      color: #101827;
+      font-size: 14px;
+      font-weight: bold;
+      text-decoration: none;
+      animation: srsPulse 2s infinite;
+    }
+
+    .srs-btn::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -60%;
+      width: 40%;
+      height: 100%;
+      background: linear-gradient(100deg,transparent,#ffffffb3,transparent);
+      animation: srsShine 2.8s infinite;
+    }
+
+    @keyframes srsPulse {
+      0% { box-shadow: 0 0 0 0 #f5b82e80; }
+      70%, 100% { box-shadow: 0 0 0 12px #f5b82e00; }
+    }
+
+    @keyframes srsShine {
+      0% { left: -60%; }
+      60%, 100% { left: 120%; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .srs-btn, .srs-btn::after { animation: none; }
+    }
   </style>
 </head>
 
@@ -215,7 +259,7 @@
        href="https://t.me/+76yr3BTsstFhOGU1"
        target="_blank"
        rel="noopener noreferrer"
-       onclick="if(typeof fbq==='function')fbq('track','Lead')">
+       onclick="if(typeof fbq==='function')fbq('track','Subscribe')">
       Join Telegram Channel
     </a>
 
@@ -230,6 +274,10 @@
     <footer>
       © 2026 Daily Market Information. All Rights Reserved.
     </footer>
+
+    <div class="srs-wrap">
+      <a class="srs-btn" href="https://t.me/srsagency" target="_blank" rel="noopener noreferrer">Ads by SRS Agency</a>
+    </div>
 
   </main>
 </body>
